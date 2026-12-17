@@ -2,4 +2,5 @@
 *.dSYM/
 *.app/
 *.zip
+*.rsls
 previous-build.*/
